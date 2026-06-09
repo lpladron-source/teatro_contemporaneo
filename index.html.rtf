@@ -1,0 +1,284 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="es">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>Espresso Theatre: Introducci\'f3n al Teatro Brit\'e1nico Contempor\'e1neo</title>\
+    <style>\
+        :root \{\
+            --primary: #f4dcd6; /* Rosa pastel/nude est\'e9tica Sabrina */\
+            --secondary: #d0a59c; /* Rosa viejo oscuro */\
+            --accent: #4a3728; /* Marr\'f3n espresso / caf\'e9 */\
+            --bg: #fffbf9; /* Blanco crema de fondo */\
+            --card-bg: #ffffff;\
+            --text: #2b1f1d;\
+            --success: #a3b899;\
+            --error: #e09f9d;\
+        \}\
+\
+        * \{\
+            box-sizing: border-box;\
+            margin: 0;\
+            padding: 0;\
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\
+        \}\
+\
+        body \{\
+            background-color: var(--bg);\
+            color: var(--text);\
+            line-height: 1.6;\
+            padding-bottom: 60px;\
+        \}\
+\
+        header \{\
+            background: linear-gradient(135deg, var(--primary), var(--secondary));\
+            color: var(--accent);\
+            padding: 40px 20px;\
+            text-align: center;\
+            border-bottom: 5px solid var(--accent);\
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);\
+        \}\
+\
+        header h1 \{\
+            font-size: 2.5rem;\
+            font-family: Georgia, serif;\
+            margin-bottom: 10px;\
+            font-weight: 800;\
+        \}\
+\
+        header p \{\
+            font-style: italic;\
+            font-size: 1.1rem;\
+            opacity: 0.9;\
+        \}\
+\
+        /* Navegaci\'f3n Estilo Pesta\'f1as M\'f3viles */\
+        nav \{\
+            display: flex;\
+            overflow-x: auto;\
+            background-color: var(--accent);\
+            sticky: top;\
+            position: sticky;\
+            top: 0;\
+            z-index: 1000;\
+        \}\
+\
+        nav button \{\
+            flex: 1;\
+            min-width: 120px;\
+            background: none;\
+            border: none;\
+            color: #fff;\
+            padding: 15px 10px;\
+            font-size: 0.9rem;\
+            font-weight: bold;\
+            cursor: pointer;\
+            transition: background 0.3s;\
+            text-align: center;\
+            white-space: nowrap;\
+        \}\
+\
+        nav button.active \{\
+            background-color: var(--secondary);\
+            color: var(--accent);\
+        \}\
+\
+        .container \{\
+            max-width: 800px;\
+            margin: 20px auto;\
+            padding: 0 15px;\
+        \}\
+\
+        .section-content \{\
+            display: none;\
+        \}\
+\
+        .section-content.active \{\
+            display: block;\
+            animation: fadeIn 0.5s ease;\
+        \}\
+\
+        @keyframes fadeIn \{\
+            from \{ opacity: 0; transform: translateY(10px); \}\
+            to \{ opacity: 1; transform: translateY(0); \}\
+        \}\
+\
+        .card \{\
+            background: var(--card-bg);\
+            border: 2px solid var(--primary);\
+            border-radius: 15px;\
+            padding: 25px;\
+            margin-bottom: 25px;\
+            box-shadow: 0 6px 12px rgba(74, 55, 40, 0.03);\
+        \}\
+\
+        h2 \{\
+            font-family: Georgia, serif;\
+            color: var(--accent);\
+            margin-bottom: 15px;\
+            border-bottom: 2px solid var(--primary);\
+            padding-bottom: 5px;\
+        \}\
+\
+        h3 \{\
+            color: var(--accent);\
+            margin-top: 15px;\
+            margin-bottom: 10px;\
+            font-size: 1.2rem;\
+        \}\
+\
+        p \{\
+            margin-bottom: 15px;\
+            text-align: justify;\
+        \}\
+\
+        ul, ol \{\
+            margin-left: 20px;\
+            margin-bottom: 15px;\
+        \}\
+\
+        li \{\
+            margin-bottom: 8px;\
+        \}\
+\
+        /* Glosario / Notas de la discograf\'eda de Sabrina */\
+        .sabrina-note \{\
+            background-color: #fcf0ed;\
+            border-left: 5px solid var(--secondary);\
+            padding: 15px;\
+            border-radius: 0 10px 10px 0;\
+            margin: 20px 0;\
+            font-size: 0.95rem;\
+        \}\
+\
+        .sabrina-note strong \{\
+            color: var(--accent);\
+        \}\
+\
+        /* Estilos del Quiz */\
+        .quiz-container \{\
+            background-color: #fdfaf9;\
+            border: 2px dashed var(--secondary);\
+            border-radius: 15px;\
+            padding: 20px;\
+            margin-top: 30px;\
+        \}\
+\
+        .quiz-title \{\
+            font-family: Georgia, serif;\
+            color: var(--accent);\
+            text-align: center;\
+            margin-bottom: 20px;\
+            font-size: 1.4rem;\
+        \}\
+\
+        .question \{\
+            margin-bottom: 20px;\
+            background: #fff;\
+            padding: 15px;\
+            border-radius: 10px;\
+            border: 1px solid var(--primary);\
+        \}\
+\
+        .question p \{\
+            font-weight: bold;\
+            margin-bottom: 10px;\
+        \}\
+\
+        .options label \{\
+            display: block;\
+            background: var(--bg);\
+            padding: 10px;\
+            margin-bottom: 8px;\
+            border-radius: 8px;\
+            cursor: pointer;\
+            border: 1px solid transparent;\
+            transition: all 0.2s;\
+        \}\
+\
+        .options label:hover \{\
+            background-color: var(--primary);\
+        \}\
+\
+        .options input \{\
+            margin-right: 10px;\
+        \}\
+\
+        .quiz-btn \{\
+            display: block;\
+            width: 100%;\
+            background-color: var(--accent);\
+            color: white;\
+            border: none;\
+            padding: 12px;\
+            font-size: 1rem;\
+            font-weight: bold;\
+            border-radius: 8px;\
+            cursor: pointer;\
+            transition: background 0.3s;\
+        \}\
+\
+        .quiz-btn:hover \{\
+            background-color: var(--secondary);\
+            color: var(--accent);\
+        \}\
+\
+        .result \{\
+            margin-top: 15px;\
+            padding: 12px;\
+            border-radius: 8px;\
+            display: none;\
+            font-weight: bold;\
+            text-align: center;\
+        \}\
+\
+        /* Footer Fijo inferior estilo App */\
+        footer \{\
+            position: fixed;\
+            bottom: 0;\
+            left: 0;\
+            width: 100%;\
+            background-color: var(--primary);\
+            color: var(--accent);\
+            text-align: center;\
+            padding: 8px;\
+            font-size: 0.8rem;\
+            font-weight: bold;\
+            border-top: 2px solid var(--secondary);\
+            z-index: 1000;\
+        \}\
+\
+        @media (max-width: 600px) \{\
+            header h1 \{ font-size: 1.8rem; \}\
+            .card \{ padding: 15px; \}\
+        \}\
+    </style>\
+</head>\
+<body>\
+\
+    <header>\
+        <h1>Espresso Theatre \uc0\u9749 \u10024 </h1>\
+        <p>Gu\'eda de Estudio Pop: Introducci\'f3n al Teatro Brit\'e1nico Contempor\'e1neo (UNED)</p>\
+    </header>\
+\
+    <nav id="app-nav">\
+        <button class="active" onclick="switchTab('u1')">Unit 1: Conceptos</button>\
+        <button onclick="switchTab('u2')">Unit 2: Post-War</button>\
+        <button onclick="switchTab('u3')">Unit 3: 60s-80s</button>\
+        <button onclick="switchTab('u4')">Unit 4: In-Yer-Face</button>\
+        <button onclick="switchTab('u5')">Unit 5: Verbatim</button>\
+    </nav>\
+\
+    <div class="container">\
+\
+        <div id="u1" class="section-content active">\
+            <div class="card">\
+                <h2>1.1.- Introducci\'f3n y Definici\'f3n del Hecho Teatral</h2>\
+                <p>El estudio del teatro moderno se basa en la transici\'f3n desde}
